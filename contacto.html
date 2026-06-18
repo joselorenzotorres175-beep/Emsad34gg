@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta name="description" content="Página web sobre el EMSaD34 San Cristóbal Chayuco">
+    <meta name="author" content="Anali Caballero Torres & Gabriel García Pablo">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="imágenes/logo-cecytee.png" type="image/x-icon">
+    <title>EMSaD 34 "San Cristóbal Chayuco"</title>
+    <link rel="stylesheet" href="CSS/Estilos.css">
+</head>
+
+<body>
+   <header class="header">
+        <div class="div-logos">
+            <a href="https://www.oaxaca.gob.mx/"><img src="imágenes/logo-oaxaca.png" alt="Oaxaca" class="logotipo1"></a>|
+            <a href="https://www.cecyteo.edu.mx/"><img src="imágenes/logo-cecyteo.png" alt="CECYTEO" class="logotipo2"></a>|
+           <a href="https://www.gob.mx/sep"><img src="imágenes/logo-sep.png" alt="SEP" class="logotipo3"></a>
+        </div>
+
+        <div class="header-logotext"> 
+            <div>
+                <img src="imágenes/logo-cecytee.png" alt="logotipo" class="logotipo">
+            </div>
+
+            <div class="header-texto">
+                <h1 class="header-h1">EMSaD 34 "San Cristóbal Chayuco"</h1>
+                <p class="header-slogan">Formando jóvenes para el futuro</p>
+            </div>
+        </div>
+    </header>
+
+   <nav class="nav">
+        <ul class="nav-menu">
+
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="historia.html">Historia</a></li>
+        <li><a href="misiónyvisión.html">Misión y visión</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="oferta.html">Oferta educativa</a></li>
+        <li><a href="eventos.html">Eventos Deportivos y Culturales</a></li>
+        <li><a href="actividadesacadémicas.html">Actividades Académicas</a></li>
+        <li><a href="docentes.html">Docentes</a></li>
+        <li><a href="galería.html">Galería</a></li>
+        <li><a href="mascota.html">Mascota</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main class="main"> 
+        <section id="mascota" Class="contacto">
+            <h2 Class="titulo-contacto">Formulario de contacto</h2>
+
+            <div class="contenedor-contacto ">
+                <form action="enviar.php" method="post" id="FGabi">
+                    <label for="nombre">Nombre: </label><br>
+                    <input type="text" name="nombre" id="nombre" required><br><br>
+
+                    <label for="apellido">apellido: </label><br>
+                    <input type="text" name="apellido" id="apellido" required><br><br>
+
+                    <label for="correo">Correo Electrónico </label><br><br>
+                    <input type="email" name="correo" id="correo" required><br><br>
+
+                    <label for="asunto">Asuntos: </label><br>
+                    <input type="text" name="asunto" id="asunto" required><br><br>
+
+                    <label for="mensaje">Mensaje: </label><br>
+                    <textarea name="mensaje" id="mensaje" rows="S" cols="40" required></textarea><br><br>
+
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+    </section>
+    </main>
+        
+   <footer class="footer">
+        <div class="div-footer">
+
+            <div class="footer-column">
+                <h3>Redes Sociales</h3>
+                <p>
+                    <a href="https://www.facebook.com/share/14QpSwVzheA/"><img src="imágenes/icono-Facebook.png" alt="icono" class="icono1"></a>
+                    @Emsad 34 San Cristobal Chayuco
+                </p>
+                <p>
+                    <img src="imágenes/icon-whatsApp.png" alt="icono" class="icono2">
+                    954-164-1366
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Ubicación</h3>
+                <p>Calle Flores Magón S/N</p>
+                <p>San Cristóbal Chayuco</p>
+                <p>San Agustín Chayuco, Oaxaca</p>
+            </div>
+
+            <div class="footer-ultimo">
+                <p>© Anali Caballero Torres & Gabriel García Pablo</p>
+                <p>- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -</p>
+                <p>Horario de atención: 8:00am a 2:00pm</p>
+            </div>
+        </div> 
+    </footer>
+    <script src="CSS/JS/script.js"></script>
+</body>
+</html>
